@@ -20,6 +20,6 @@ This mod adds new roles and features to [TownOfHost-K](https://github.com/KYMari
 
 *TownOfHost-K itself is a mod that adds roles and features to [TownOfHost](https://github.com/tukasa0001/TownOfHost).*
 
-**Please report bugs that occur in TownOfHost-Fun to TownOfHost-Fun first, and do not report them to the original, TOH-K, or other mods.**<br>
+**Please report bugs that occur in TownOfHost-Fun to TownOfHost-Fun first,and do not report them to the original TOH, TOH-K, or other mods.**<br>
 
 Additionally, questions and bug reports regarding TownOfHost-Fun are primarily handled on Discord only.<br>
