@@ -65,6 +65,10 @@
 ・ [[Paparazzi]]<br>
 ・ [[Seeker]]<br>
 ・ [[Yandere]]<br>
+・ [[Angel]]<br>
+　┣ [[FallenAngel]]<br>
+　┣ [[Wretch]]<br>
+　┗ [[Archangel]]<br>
 </details>
 <details close>
 <summary>AddOns</summary>
