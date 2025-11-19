@@ -111,6 +111,8 @@ TOH-F added roles and settings to TOH / TOH-K.<br>
 <summary>TOH-F Features</summary>
 ・ [[CustomPromotion]]<br>
 ・ [[ChatCommands]]<br>
+・ [Message division amount settings](https://github.com/ToritenKabosu/TOH-F_English_wiki/wiki/MsgDivisionAmountStgs/)<br>
+・ [Customizable task hints](https://github.com/ToritenKabosu/TOH-F_English_wiki/wiki/CustomTaskHint/)<br>
 </details>
 
 ****
