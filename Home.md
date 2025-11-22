@@ -12,7 +12,7 @@ For roles and features from TownOfHost or TownOfHost-K, please refer to [this pa
 The Wiki is still under construction, so please be patient.
 
 ## About this Mod
-[[TERMS_OF_USE]]<br>
+[TERMS_OF_USE](https://github.com/ToritenKabosu/TOH-F_English_wiki/wiki/Terms-of-Use)<br>
 This mod is unofficial, and the developer of Among Us, *Innersloth*, is not involved in any way with the development of this mod.<br>
 Please do not contact the official developers regarding issues with this mod.<br><br>
 
