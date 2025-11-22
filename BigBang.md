@@ -26,9 +26,9 @@ When **“Show Warning Before Big Bang”** is OFF:
 | Setting Name | Description |
 |--------------|-------------|
 | Big Bang Cooldown | Cooldown for the Big Bang ability |
-| Include Impostors in Explosion | Whether Impostors are affected by Big Bang |
-| ┗ Count Big Wolf as Crew | Whether Big Wolf is counted as Crew for explosion |
-| Include Madmates in Explosion | Whether Madmates are affected by Big Bang |
-| Include Monarch/Guarded Players | Whether certain protected or special-status players are always affected |
+| Involving the Imposter in the Explosion | Whether Impostors are affected by Big Bang |
+| ┗ Count BossWolf as Crew | Whether Big Wolf is counted as Crew for explosion |
+| Involving the Madmate in the Explosion | Whether Madmates are affected by Big Bang |
+| Include King/Guarding players in the explosion | Whether certain protected or special-status players are always affected |
 | Show Warning Before Big Bang | When enabled, players in the same room see a warning beforehand |
-| ┗ Warning Duration | Length of time the warning is displayed |
+| ┗ Warning duration | Length of time the warning is displayed |
