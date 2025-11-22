@@ -15,6 +15,7 @@
 ・ [[AppleGranny]]<br>
 ・ [[BigBang]]<br>
 ・ [[Driver]]<br>
+・ [[CyberHacker]]<br>
 ・ [[EvilManipulator]]<br>
 ・ [[EvilReporter]]<br>
 ・ [[FlameKiller]]<br>
