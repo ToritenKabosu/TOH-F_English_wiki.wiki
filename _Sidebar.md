@@ -31,7 +31,7 @@
 ・ [[Parasite]]<br>
 </details>
 <details close>
-<summary>Madmate Faction Roles</summary>
+<summary>Madmate</summary>
 <h4>TOH-F Roles</h4>
 ・ [[MadManipulator]]<br>
 ・ [[MadMarter]]<br>
