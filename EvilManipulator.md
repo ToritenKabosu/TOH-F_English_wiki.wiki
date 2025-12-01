@@ -25,7 +25,7 @@ Can change the vote destination of players who have already voted (cannot skip).
 ### Settings
 
 | Setting Name | Description |
-|------ -|------|
+|--------|------|
 | Maximum skill uses per game | Maximum uses of the “Manipulate” ability |
 | Maximum skill uses per meeting | Maximum uses of the “Manipulate” ability per meeting |
 | Notify vote manipulation in next meeting | When on, a log will appear in the meeting info section during the next meeting after using Manipulate |
