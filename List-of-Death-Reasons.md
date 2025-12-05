@@ -1,0 +1,9 @@
+# Cause of Death List
+
+| Cause of Death | Role |
+|-----|------|
+| Kill | Pure Impostor, [Jackal](https://github.com/KYMario/TownOfHost-K/wiki/ジャッカル/), etc. |
+| Banished | [[Seeker]] etc. |
+| Suicide | [Dictator](https://github.com/KYMario/TownOfHost-K/wiki/ディクテーター), [Ruler (with settings)](https://github.com/KYMario/TownOfHost-K/wiki/君臨者/), [Shy Boy](https://github.com/KYMario/TownOfHost-K/wiki/シャイボーイ),<br>[Connect Saver (with settings)](https://github.com/KYMario/TownOfHost-K/wiki/コネクトセーバー), [Serial Killer](https://github.com/KYMario/TownOfHost-K/wiki/シリアルキラー), [Mad Avenger](https://github.com/KYMario/TownOfHost-K/wiki/マッドアベンジャー),<br> [Mad Suicide (Configuration Available)](https://github.com/KYMario/TownOfHost-K/wiki/マッドスーサイド), [Madonna](https://github.com/KYMario/TownOfHost-K/wiki/マドンナ),<br> [Terrorist](https://github.com/KYMario/TownOfHost-K/wiki/テロリスト), [All-Rounder (Dictator)](https://github.com/KYMario/TownOfHost-K/wiki/オールラウンダー), [Survive Killer (Serial Killer)](https://github.com/ToritenKabosu/TownOfHost-Fun/wiki/サバイブキラー) | Normal Suicide |
+| Cursed Killing | [Witch](https://github.com/KYMario/TownOfHost-K/wiki/ウィッチ), [Curse Maker](https://github.com/KYMario/TownOfHost-K/wiki/カースメーカー), [Fox Spirit](https://github.com/KYMario/TownOfHost-K/wiki/妖狐),<br> [Martyr (Fox Fortune-Teller)](https://github.com/ToritenKabosu/TownOfHost-Fun/wiki/殉教者), ([Mad Martyr (Fox Fortune-Teller)](https://github.com/ToritenKabosu/TownOfHost-Fun/wiki/マッドマルター) |
+| Follow-up | [Twins](https://github.com/KYMario/TownOfHost-K/wiki/双子), [Lovers/Color Lovers](https://github.com/KYMario/TownOfHost-K/wiki/ラバーズ/), 
