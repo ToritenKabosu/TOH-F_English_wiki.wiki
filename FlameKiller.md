@@ -1,7 +1,7 @@
 # Flame Killer
 Faction: Impostor<br>
 Replacement: Phantom<br>
-Intro: Hellfire<br>
+Intro: Hellfire　Hell<br>
 
 ![20BA8D~1](https://github.com/user-attachments/assets/a6d0ed34-822a-487a-a484-d3a9d10709be)
 
