@@ -16,7 +16,7 @@ Cause of Death: Burned to Death
 ## Abilities
 
 ◎ Burning<br>
-　 Burns the kill target when the ability is activated.<br>
+　 Burning the kill target when the ability is activated.<br>
 　 The burned player dies after a set amount of time.<br>
 
 ★ spread<br>
