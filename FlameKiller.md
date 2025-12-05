@@ -15,11 +15,11 @@ and die after a few seconds.<br>
 Cause of Death: Burned to Death
 ## Abilities
 
-◎ Burn<br>
+◎ Burning<br>
 　 Burns the kill target when the ability is activated.<br>
 　 The burned player dies after a set amount of time.<br>
 
-★ Catch Fire<br>
+★ spread<br>
 　 Players who stay within a certain range of a burned player for a set amount of time will also catch fire.<br>
 
 
@@ -29,7 +29,7 @@ Cause of Death: Burned to Death
 |--------|------|
 | Kill Cooldown | Normal kill cooldown |
 | Burn Cooldown | Ability “Burn” cooldown |
-| Burn Approach Time | Time required to approach a kill target to use the “Burn” ability |
+| Burn Approach Time | Time required to approach a kill target to use the “Burning” ability |
 | Time to Ignite | Time required for the “Ignite” ability |
 | Ignite Range (Radius) | Range within which the “Ignite” ability activates |
 | Time to Death After Ignition | Time until a burned player dies |
