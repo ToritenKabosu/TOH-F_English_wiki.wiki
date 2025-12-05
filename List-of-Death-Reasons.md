@@ -21,3 +21,20 @@
 | Magic | [Magician](https://github.com/KYMario/TownOfHost-K/wiki/マジシャン) |
 | Gesser | [Gesser](https://github.com/KYMario/TownOfHost-K/wiki/ゲッサー), [Martyr (Gesser)](https://github.com/KYMario/TownOfHost-K/wiki/殉教者), [Mad Maltra (Gesser)](https://github.com/KYMario/TownOfHost-K/wiki/マッドマルター) |
 | Teleport Kill | [Teleport Killer]
+| Teleport Kill | [Teleport Killer](https://github.com/KYMario/TownOfHost-K/wiki/テレポートキラー) |
+| Trap | [Vent Hunter](https://github.com/KYMario/TownOfHost-K/wiki/ベントハンター) |
+| Non-Gathering | [Charisma Master](https://github.com/KYMario/TownOfHost-K/wiki/カリスマスター), [Survive Killer (Charisma Master)](https://github.com/ToritenKabosu/TownOfHost-Fun/wiki/サバイブキラー) |
+| Big Bang | [Big Bang](https://github.com/ToritenKabosu/TownOfHost-Fun/wiki/ビッグバン) |
+| Run Over | [Driver](https://github.com/ToritenKabosu/TownOfHost-Fun/wiki/運転手) |
+| Remote Bombing Death | [Remote Bomber](https://github.com/ToritenKabosu/TownOfHost-Fun/wiki/リモートボンバー) |
+| Decoy | [Mad Scapegoater](https://github.com/ToritenKabosu/TownOfHost-Fun/wiki/マッドスケープゴーター) |
+| Taking | [Taking](https://github.com/ToritenKabosu/TownOfHost-Fun/wiki/テイキング) |
+| Fracture Death | [Wakeling](https://github.com/ToritenKabosu/TownOfHost-Fun/wiki/ウェークリング) |
+| Predation | [Jellyfish](https://github.com/ToritenKabosu/TownOfHost-Fun/wiki/クラゲ) |
+| Explosion | [The Rescuer](https://github.com/ToritenKabosu/TownOfHost-Fun/wiki/救済者) |
+| Poisoned to death | [Apple Seller Old Woman](https://github.com/ToritenKabosu/TownOfHost-Fun/wiki/林檎売りの老婆) |
+| Died alone | [Wicked Woman](https://github.com/ToritenKabosu/TownOfHost-Fun/wiki/悪女) |
+| Suicide by Fall | [Wicked Woman](https://github.com/ToritenKabosu/TownOfHost-Fun/wiki/悪女) |
+| Sympathy | [Echo](https://github.com/ToritenKabosu/TownOfHost-Fun/wiki/エコー) |
+| Finale Entanglement | [Finale](https://github.com/ToritenKabosu/TownOfHost-Fun/wiki/フィナーレ) |
+| Dream Eater | [Baku](https://github.com/ToritenKabosu/TownOfHost-Fun/wiki/バク) |
