@@ -2,7 +2,7 @@
 Faction: Impostor  
 Replacement: Phantom  
 Intro: Care for a poisoned apple?  
-![202512~4](https://github.com/user-attachments/assets/d62df371-4912-4710-bb8e-e66ea4cc93ec)
+![20E0F6~1](https://github.com/user-attachments/assets/1e74b4dd-2305-4315-beae-7814e4973193)
 
 ## Overview
 Single-clicking the kill button (normal click) hands a “Poisoned Apple” to the kill target.  
