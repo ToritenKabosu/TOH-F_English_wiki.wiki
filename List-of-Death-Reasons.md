@@ -38,3 +38,5 @@
 | Sympathy | [Echo](https://github.com/ToritenKabosu/TownOfHost-Fun/wiki/エコー) |
 | Finale Entanglement | [Finale](https://github.com/ToritenKabosu/TownOfHost-Fun/wiki/フィナーレ) |
 | Dream Eater | [Baku](https://github.com/ToritenKabosu/TownOfHost-Fun/wiki/バク) |
+| Ascension | [Narehate](https://github.com/ToritenKabosu/TownOfHost-Fun/wiki/なれはて) |
+| Delay Kill | [Delay](https://github.com/ToritenKabosu/TownOfHost-Fun/wiki/ディレイ) |
