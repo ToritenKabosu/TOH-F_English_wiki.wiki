@@ -2,7 +2,7 @@
 Faction: Impostor  
 Replacement: Phantom  
 Intro: Run over the crew!!  
-![209A09~1](https://github.com/user-attachments/assets/8ad59548-6d55-4163-8c32-dbbd1b8a8834)
+![20D9EE~1](https://github.com/user-attachments/assets/39e8d618-6b94-4133-96a9-2928eacba52b)
 
 ## Overview
 Using the One-Click Button shifts the player into Drive Mode.  
