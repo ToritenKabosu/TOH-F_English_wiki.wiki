@@ -3,7 +3,7 @@
 Faction: Impostor  
 Replacement: Phantom  
 Intro: Disable communications  
-![207E93~2](https://github.com/user-attachments/assets/a0a4713d-1529-4503-adbf-9cbf1cd860f5)
+![2073CD~1](https://github.com/user-attachments/assets/dcdecbee-f956-4daa-a106-75d74bd989e3)
 
 ## Overview
 Pressing the Phantom button triggers a custom Communications Sabotage (CyberHacker).  
