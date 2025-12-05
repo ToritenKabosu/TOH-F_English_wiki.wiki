@@ -2,7 +2,7 @@
 Faction: Impostor<br>
 Replacement: Phantom<br>
 Intro: Let me pet my pet<br>
-![20A22B~1](https://github.com/user-attachments/assets/4864751c-69ce-429d-b0bc-b4101a066b91)
+![204FD9~1](https://github.com/user-attachments/assets/ca76efbd-d332-48fa-89b5-714cd957f88b)
 
 ## Overview
 With a single click, you can make all players pet your pet.<br>
