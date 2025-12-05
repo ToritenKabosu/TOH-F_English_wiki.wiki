@@ -16,10 +16,12 @@ Cause of Death: Burned to Death
 ## Abilities
 
 ◎ Burn<br>
+<br>
 　 Burns the kill target when the ability is activated.<br>
 　 The burned player dies after a set amount of time.<br>
 
 ★ Catch Fire<br>
+<br>
 　 Players who stay within a certain range of a burned player for a set amount of time will also catch fire.<br>
 
 
