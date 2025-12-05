@@ -2,7 +2,7 @@
 Faction: Imposter<br>
 Replacement: Shapeshifter<br>
 Intro: Report corpses remotely<br>
-![208F98~1](https://github.com/user-attachments/assets/87ab7cfc-4d1e-4e85-bdcf-5ee1ef238335)
+![200AF0~1](https://github.com/user-attachments/assets/6a007841-9bae-43d7-9879-c4fd4cd1655c)
 
 ## Overview
 Allows you to select and report corpses.<br>
