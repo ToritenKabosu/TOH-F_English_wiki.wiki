@@ -2,7 +2,7 @@
 Faction: Impostor<br>
 Replacement: Impostor<br>
 Intro: Gradually changing<br>
-![image](https://github.com/user-attachments/assets/8157af15-f4b9-4fba-859a-4e2ca1578e31)
+![image](https://github.com/user-attachments/assets/09629a13-3f8d-4510-93cd-a8c05952d830)
 
 ## Overview
 Each turn, you switch between Crew and Imposter.<br>
