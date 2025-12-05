@@ -3,7 +3,7 @@ Faction: Impostor<br>
 Replacement: Phantom<br>
 Intro: Let's commit suicide in the meeting<br>
 
-![202509~3](https://github.com/user-attachments/assets/0d308c86-3ef3-4d98-b608-0287254ff9ba)
+![image](https://github.com/user-attachments/assets/7d22053f-5860-4a3f-a026-d241eb4c9f66)
 
 ## Overview
 By voting for yourself during the meeting, you can commit suicide.
