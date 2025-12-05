@@ -33,6 +33,6 @@ Cause of Death: Burned to Death
 | Time to Ignite | Time required for the “Ignite” ability |
 | Ignite Range (Radius) | Range within which the “Ignite” ability activates |
 | Time to Death After Ignition | Time until a burned player dies |
-| Maximum skill uses per game | Maximum number of times the “Burn” ability can be used |
+| Maximum skill uses per game | Maximum number of times the “Burning” ability can be used |
 | Can use Vent | Whether Vent can be used |
 | Can use Sabotage | Whether sabotage actions other than door closing can be used |
