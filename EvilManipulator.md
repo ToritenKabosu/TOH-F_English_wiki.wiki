@@ -3,7 +3,7 @@ Faction: Imposter<br>
 Replacement: Imposter<br>
 Intro: Manipulate the votes<br>
 
-![20C171~1](https://github.com/user-attachments/assets/c1fecdda-ffcc-4594-8719-45fe31829ea3)
+![202800~1](https://github.com/user-attachments/assets/1d7f5947-3575-48c8-a89b-8435fd5c7243)
 
 ## Overview
 Can change the vote destination of players who have already voted (cannot skip).<br>
