@@ -2,7 +2,7 @@
 Faction: Impostor  
 Replacement: Phantom  
 Intro: Wipe out the players  
-![200F7F~1](https://github.com/user-attachments/assets/9bde9f2e-5e14-4199-a075-3588cce3f223)
+![204382~1](https://github.com/user-attachments/assets/49fbbc5c-8c82-41d3-918a-5e407949f0f5)
 
 ## Overview
 When **“Show Warning Before Big Bang”** is ON:  
