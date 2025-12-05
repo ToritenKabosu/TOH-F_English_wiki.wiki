@@ -29,7 +29,7 @@
 | Remote Bombing Death | [Remote Bomber](https://github.com/ToritenKabosu/TownOfHost-Fun/wiki/リモートボンバー) |
 | Decoy | [Mad Scapegoater](https://github.com/ToritenKabosu/TownOfHost-Fun/wiki/マッドスケープゴーター) |
 | Taking | [Taking](https://github.com/ToritenKabosu/TownOfHost-Fun/wiki/テイキング) |
-| Fracture Death | [Wakeling](https://github.com/ToritenKabosu/TownOfHost-Fun/wiki/ウェークリング) |
+| Fracture Death | [Wakeling](https://github.com/ToritenKabosu/TownOfHost-Fun/wiki/ウィークリング) |
 | Predation | [Jellyfish](https://github.com/ToritenKabosu/TownOfHost-Fun/wiki/クラゲ) |
 | Explosion | [The Rescuer](https://github.com/ToritenKabosu/TownOfHost-Fun/wiki/救済者) |
 | Poisoned to death | [Apple Seller Old Woman](https://github.com/ToritenKabosu/TownOfHost-Fun/wiki/林檎売りの老婆) |
