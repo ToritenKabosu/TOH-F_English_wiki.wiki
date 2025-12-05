@@ -1,7 +1,7 @@
 # Flame Killer
 Faction: Impostor<br>
 Replacement: Phantom<br>
-Intro: Hellfire hell<br>
+Intro: Hellfire<br>
 
 ![20BA8D~1](https://github.com/user-attachments/assets/a6d0ed34-822a-487a-a484-d3a9d10709be)
 
@@ -16,12 +16,10 @@ Cause of Death: Burned to Death
 ## Abilities
 
 ◎ Burn<br>
-<br>
 　 Burns the kill target when the ability is activated.<br>
 　 The burned player dies after a set amount of time.<br>
 
 ★ Catch Fire<br>
-<br>
 　 Players who stay within a certain range of a burned player for a set amount of time will also catch fire.<br>
 
 
