@@ -2,7 +2,7 @@
 Faction: Impostor<br>
 Replacement: Phantom<br>
 Intro: Did you enjoy the parting gift?<br>
-![20E559~1](https://github.com/user-attachments/assets/66119e88-c79d-4785-8f54-ac8f941e0324)
+![20D691~1](https://github.com/user-attachments/assets/f48a2c8c-55f6-4f4b-811b-fc8458125f05)
 
 
 
