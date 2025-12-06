@@ -2,7 +2,7 @@
 Faction: Imposter<br>
 Replacement: Phantom<br>
 Intro: I want that ability....<br>
-![203D93~1](https://github.com/user-attachments/assets/41421c50-2bb6-41d9-847c-6fe29758a77d)
+![2046C6~1](https://github.com/user-attachments/assets/5cba757a-62df-4512-9804-7b0661cb51e0)
 
 ## Overview
 Performing specific actions allows you to earn points.<br>
