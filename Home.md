@@ -9,7 +9,8 @@ Here, you can find explanations of roles and features.<br>
 Please note that this Wiki currently only contains pages for roles unique to TownOfHost-Fun.<br>
 For roles and features from TownOfHost or TownOfHost-K, please refer to [this page](https://github.com/KYMario/TownOfHost-K/wiki).<br>
 *Also, links in the sidebar for TownOfHost/TownOfHost-K roles and TownOfHost-K features will redirect to the TownOfHost-K Wiki.*<br>
-The Wiki is still under construction, so please be patient.
+The Wiki is still under construction, so please be patient.<br>
+※Please note that the English may be unstable at times due to the use of translation.
 
 ## About this Mod
 [TERMS_OF_USE](https://github.com/ToritenKabosu/TOH-F_English_wiki/wiki/Terms-of-Use)<br>
