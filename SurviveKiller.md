@@ -52,4 +52,4 @@ To unlock an ability:<br>
 | ┃　┗Can remove roles from Sheriff-type ||
 | ┣Can remove roles from Madmates ||
 | ┗Can remove roles from Neutrals ||
-| Can obtain the [Charisma Master]
+| Can obtain the [Charisma Master](https://github.com/KYMario/TownOfHost-K/wiki/カリスマスター) Ability Acquisition ||
