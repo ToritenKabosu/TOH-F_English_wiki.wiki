@@ -97,7 +97,7 @@
 <summary>Additional Settings</summary>
 TOH-F added roles and settings to TOH / TOH-K.<br>
 <h4>Crewmate</h4>
-・ [Additional Settings for NiceLogger](https://github.com/ToritenKabosu/TOH-F_English_wiki/A_NiceLogger)<br>
+・ [[Additional Settings for NiceLogger]]<br>
 <h4>Neutral</h4>
 ・ [AdditionalSettingsforJester](https://github.com/ToritenKabosu/TOH-F_English_wiki/A_Jester)<br>
 ・ [AdditionalSettingsforJackalDoll](https://github.com/ToritenKabosu/TOH-F_English_wiki/A_JackalDoll)<br>
