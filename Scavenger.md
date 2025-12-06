@@ -1,5 +1,5 @@
 # Scavenger
-Ported from [TownOfNext](https://github.com/TownOfNext/TownOfNext/)
+Ported from [TownOfNext](https://github.com/TownOfNext/TownOfNext/)<br>
 Faction: Impostor<br>
 Replacement: Phantom<br>
 Intro: Devour<br>
