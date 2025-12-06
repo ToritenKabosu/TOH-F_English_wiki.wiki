@@ -1,4 +1,4 @@
-# Parasiter
+# Parasite
 Faction: Impostor<br>
 Replacement: Phantom → Crewmate<br>
 Intro: I'll dump everything on you<br>
