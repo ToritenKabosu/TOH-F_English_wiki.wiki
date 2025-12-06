@@ -2,7 +2,7 @@
 Faction: Impostor<br>
 Replacement: Phantom<br>
 Intro: Let's connect the vents!<br>
-![201D99~1](https://github.com/user-attachments/assets/3b3fcf16-8c5f-40fe-ae57-f7a2534ce00c)
+![203636~1](https://github.com/user-attachments/assets/08f77017-1d55-435f-977b-6c77c20fdd7a)
 ## Overview
 Switch between normal vent mode and connect mode with a single click button.<br>
 In Connect Mode, you can enter two vents and link them together.<br>
