@@ -2,7 +2,7 @@
 Faction: Impostor<br>
 Replacement: Impostor<br>
 Intro: I won't rely on anyone anymore
-![image](https://github.com/user-attachments/assets/11d34517-cecd-4946-8193-94bd4d5f7360)
+![image](https://github.com/user-attachments/assets/b5196a29-7e5e-43d4-ab74-1faa4ea99a20)
 
 ## Overview
 You cannot identify fellow Impostors, and attempts to kill them result in their actual death.<br>
