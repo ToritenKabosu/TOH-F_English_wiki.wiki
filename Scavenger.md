@@ -16,4 +16,8 @@ Killing with the One-Click Button makes the corpse untaggable.
 
 
 ### Settings
-None
+| Setting Item | Overview |
+|-----|-----|
+| Kill Cooldown | Kill Button Kill Cooldown |
+| Kill Cooldown | Scavenge Kill Cooldown |
+| Maximum Skill Usage per Game ||
