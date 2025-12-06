@@ -3,7 +3,7 @@ Ported from [TownOfNext](https://github.com/TownOfNext/TownOfNext/)<br>
 Faction: Impostor<br>
 Replacement: Phantom<br>
 Intro: Devour<br>
-![20AB8F~1](https://github.com/user-attachments/assets/3fc3a620-35ef-4d14-833a-7088eb51b151)
+![203C94~1](https://github.com/user-attachments/assets/1979f9f5-c53b-4ebb-a237-0f9027895e5f)
 
 ## Overview
 Kill players with the One-Click Button/Kill Button.<br>
