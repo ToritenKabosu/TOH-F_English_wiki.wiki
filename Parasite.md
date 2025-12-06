@@ -36,5 +36,5 @@ Additionally, the Parasite receives tasks after parasitizing. If the task comple
 | Parasite Cooldown | Cooldown for the “Parasite” ability |
 | Apply Not Voter after Parasite | Whether to apply [Not Voter](https://github.com/KYMario/TownOfHost-K/ノットヴォウター/) to the Parasite after parasitizing |
 | Sabotage cannot be fixed after parasitizing | Whether the Parasite can remove sabotage after parasitizing |
-| Task completion rate granting buffs | Parasite's task completion rate granting buffs to [[Hijack Impostor]] |
-| Hijack Impostor Kill Cooldown | [[Hijack Impostor]]'s kill cooldown |
+| Task completion rate granting buffs | Parasite's task completion rate granting buffs to [[Hijack Imposter]] |
+| Hijack Impostor Kill Cooldown | [[Hijack Imposter]]'s kill cooldown |
