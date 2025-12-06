@@ -2,8 +2,7 @@
 Faction: Impostor<br>
 Replacement: Phantom → Crewmate<br>
 Intro: I'll dump everything on you<br>
-![image](https://github.com/user-attachments/assets/23eb2bbd-a8ac-43d6-9b1b-1f9148935fd6)
-
+![image](https://github.com/user-attachments/assets/b3d5069a-a040-4f1e-82eb-f6bc7728aa24)
 ## Overview
 When the one-click button is used, the Parasite begins infecting the current kill target.<br>
 One meeting is required for the infection to complete.<br><br>
