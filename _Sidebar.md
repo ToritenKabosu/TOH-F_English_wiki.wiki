@@ -29,6 +29,7 @@
 ・ [[Finale]]<br>
 ・ [[VentConnector]]<br>
 ・ [[Parasite]]<br>
+┗ [[Hijack Imposter]]
 </details>
 <details close>
 <summary>Madmate</summary>
