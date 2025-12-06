@@ -53,3 +53,50 @@ To unlock an ability:<br>
 | ┣Can remove roles from Madmates ||
 | ┗Can remove roles from Neutrals ||
 | Can obtain the [Charisma Master](https://github.com/KYMario/TownOfHost-K/wiki/カリスマスター) Ability Acquisition ||
+| ┣Required Points ||
+| ┣Kill Cooldown ||
+| ┣Grouping Ability Kill Cooldown (≥ Kill Cooldown) | Must be longer than Kill Cooldown |
+| ┣Number of uses for Gathering Ability ||
+| ┣Players who cannot gather self-destruct ||
+| ┗Can gather everyone at once ||
+| [Great Wolf](https://github.com/KYMario/TownOfHost-K/wiki/大狼) ability can be obtained ||
+| ┣Kill Cooldown ||
+| ┣ Counterattack the cause of death from Sheriff's friendly fire ||
+| ┗ Display a special message when surviving ||
+| Can obtain the ability of [Bombardier](https://github.com/KYMario/TownOfHost-K/wiki/爆弾魔) ||
+| ┣ Required Points ||
+| ┣ Kill Cool ||
+| ┣Time until explosion ||
+| ┣Explosion radius ||
+| ┣Number of bombs held ||
+| ┗Cool-down ||
+| Can obtain the [Serial Killer](https://github.com/KYMario/TownOfHost-K/wiki/シリアルキラー) ability ||
+| ┣Required points ||
+| ┣Kill Cool ||
+| ┣Seconds until suicide ||
+| ┗Activates suicide timer from initial state ||
+| Can obtain the [Stealth](https://github.com/KYMario/TownOfHost-K/wiki/ステルス) ability ||
+| ┣Required Points ||
+| ┣Kill Cooldown ||
+| ┣Excludes Impostors from blackout effect ||
+| ┣Fade Duration ||
+| ┗Add a fade room with one click ||
+|　┣Number of rooms that can be faded simultaneously ||
+|　┗Cooldown ||
+| Obtain the [Evil Teller](https://github.com/KYMario/TownOfHost-K/wiki/イビルテラー) ability ||
+| ┣Required Points ||
+| ┣Kill Cooldown ||
+| ┣Cooldown ||
+| ┣Number of Divinations Possible ||
+| ┣Time Required for Divination ||
+| ┣Range Required for Divination ||
+| ┣Divines role instead of faction ||
+| ┣Detects role changes on target ||
+| ┗Resets Kill Cooldown after ability use ||
+| Required Points ||
+| Obtain the [Bounty Hunter](https://github.com/KYMario/TownOfHost-K/wiki/バウンティハンター) ability ||
+| ┣Kill Cooldown ||
+| ┣Target Change Time ||
+| ┣Kill Cooldown when killing target ||
+| ┣Kill Cooldown when killing non-target ||
+| ┗Display arrow pointing to target ||
