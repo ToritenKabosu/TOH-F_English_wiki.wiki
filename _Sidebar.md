@@ -99,8 +99,8 @@ TOH-F added roles and settings to TOH / TOH-K.<br>
 <h4>Crewmate</h4>
 ・ [Additional Settings for NiceLogger](https://github.com/ToritenKabosu/TOH-F_English_wiki/A_NiceLogger)<br>
 <h4>Neutral</h4>
-・ [Additional Settings for Jester](https://github.com/ToritenKabosu/TOH-F_English_wiki/A_Jester)<br>
-・ [Additional Settings for JackalDoll](https://github.com/ToritenKabosu/TOH-F_English_wiki/A_JackalDoll)<br>
+・ [AdditionalSettingsforJester](https://github.com/ToritenKabosu/TOH-F_English_wiki/A_Jester)<br>
+・ [AdditionalSettingsforJackalDoll](https://github.com/ToritenKabosu/TOH-F_English_wiki/A_JackalDoll)<br>
 </details>
 
 [[List of Killable Neutrals]]<br>
