@@ -2,7 +2,7 @@
 Faction: Impostor<br>
 Replacement: Phantom<br>
 Intro: Let's plant a remote bomb!<br>
-![207B67~1](https://github.com/user-attachments/assets/98ca7324-a939-4513-a5cd-c2fda4b29e22)
+![20CD65~1](https://github.com/user-attachments/assets/a9761a09-5c1b-44e3-bf0d-b65479525d83)
 
 ## Overview
 Place a bomb at your current location with a single click.<br>
