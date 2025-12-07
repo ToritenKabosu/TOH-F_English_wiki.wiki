@@ -15,7 +15,6 @@ During meetings, vote for yourself. After voting for the target whose vote you w
 
 ## Settings
 | Setting Name | Description |
-
 |--------|------|
 | Maximum Skill Uses per Game | Maximum uses of the “Manipulate” ability |
 | Maximum Skill Uses per Meeting | Maximum uses of the “Manipulate” ability per meeting |
