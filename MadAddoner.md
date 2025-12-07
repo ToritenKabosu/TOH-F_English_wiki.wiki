@@ -6,7 +6,7 @@ Original Idea: [TownOfHost-K](https://github.com/KYMario/TownOfHost-K)
 
 Faction: Impostor<br>
 Replaces: Crewmate<br>
-Intro: Utilize various abilities to aid the Impostor
+Intro: Utilize various abilities to aid the Impostor<br>
 Help the Impostors to leverage various Modifiers
 ![201A2A~1](https://github.com/user-attachments/assets/6e806f93-4bd3-4e53-adbb-6b155de3908f)
 
