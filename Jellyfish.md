@@ -34,7 +34,7 @@ Additionally, if a meeting is entered during predation, the predation is interru
 | Predations Required for Victory             | Minimum predations needed for victory. Achieving this grants immediate solo victory. |
 | Can Use Vent                               |  |
 | Can Use Sabotage                   |  |
-| Trigger Self-Report When Bait is Preyed? | Also applies to Incendiaries, etc. |
+| Trigger Self-Report When Bait is Preyed? | Also applies to Incender etc. |
 
 
 
