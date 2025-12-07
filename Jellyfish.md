@@ -25,19 +25,9 @@ Additionally, if a meeting is entered during predation, the predation is interru
 
 
 ## Settings
-Victory Priority:<br>
-Predation Cooldown:<br>
-Predation Duration:<br>
-Predations Required for Victory:<br>
-Maximum Skill Usage per Game:<br>
-Can Use Vents:<br>
-Can Use Sabotage:<br>
-Self-Report After Bait Predation:<br>
 
-
-
-| Setting Name                                | Description                                                 |
-|--------------------------------------------|----------------------------------------- -------------|
+| Setting Name          　　      | Description                           |
+|---------------------------|-------------------------------------------|
 | Victory Priority                            |  |
 | Predation Cooldown                          |  |
 | Predation Time                             |  |
