@@ -1,7 +1,7 @@
 # How to Read Role Descriptions
 
 ## Example of a Neutral Role:<br><br>
-![jellyfish_desc1](https://github.com/user-attachments/assets/90ce7a29-43fd-40f3-a4c2-bbd3be7c1a1e)
+![image](https://github.com/user-attachments/assets/fe1e8907-0384-47e9-9c56-9d992c8f8a42)
 ![jellyfish_desc2](https://github.com/user-attachments/assets/ef6962d1-8a5f-4322-80c9-ac12ddcffd2a)  
 (Win conditions generally apply only to Neutral roles)
 
