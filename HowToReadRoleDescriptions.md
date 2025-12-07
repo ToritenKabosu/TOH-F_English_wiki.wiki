@@ -2,7 +2,7 @@
 
 ## Example of a Neutral Role:<br><br>
 ![image](https://github.com/user-attachments/assets/eca58118-4719-4eb2-bd19-e0667cb027c8)
-![jellyfish_desc2](https://github.com/user-attachments/assets/ef6962d1-8a5f-4322-80c9-ac12ddcffd2a)  
+![image](https://github.com/user-attachments/assets/be73f361-f873-4588-8528-2a0699cf712c)
 (Win conditions generally apply only to Neutral roles)
 
 ## Example of an Attribute:<br><br>
