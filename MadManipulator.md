@@ -1,7 +1,7 @@
 # Mad Manipulator<br>
 Faction: Impostor<br>
 Replaces: Crewmate<br>
-Intro: Manipulate votes to aid the Impostors!<br>
+Intro: Manipulate votes to aid the Impostors<br>
 
 ![20E938~1](https://github.com/user-attachments/assets/fd201b32-7feb-40b7-ba9c-ca44755ac50e)
 
