@@ -1,1 +1,1 @@
-日本語の方はこちら→https://github.com/ToritenKabosu/TownOfHost-Fun/wiki
+日本語の方は[こちら](https://github.com/ToritenKabosu/TownOfHost-Fun/wiki)
