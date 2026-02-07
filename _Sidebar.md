@@ -115,7 +115,7 @@ TOH-F added roles and settings to TOH / TOH-K.<br>
 ・ [[ChatCommands]]<br>
 ・ <a href="https://github.com/ToritenKabosu/TOH-F_English_wiki/wiki/MsgDivisionAmountStgs">Message division amount settings</a><br>
 ・ <a href="https://github.com/ToritenKabosu/TOH-F_English_wiki/wiki/CustomTaskHint">Customizable task hints</a><br>
-・ [In-Game Report & Suggestion Feature](https://github.com/ToritenKabosu/TOH-F_English_wiki/wiki/In%E2%80%90Game-Report-&-Suggestion-Feature)
+・ [[In Game Report and Suggestion Feature]]
 </details>
 
 ****
