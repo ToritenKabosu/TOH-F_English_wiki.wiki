@@ -1,102 +1,109 @@
 # SurviveKiller
-Faction: Imposter<br>
+Faction: Impostor<br>
 Replacement: Phantom<br>
-Intro: I want that ability....<br>
-![2046C6~1](https://github.com/user-attachments/assets/5cba757a-62df-4512-9804-7b0661cb51e0)
-
+![203D93~1](https://github.com/user-attachments/assets/41421c50-2bb6-41d9-847c-6fe29758a77d)
 ## Overview
-Performing specific actions allows you to earn points.<br>
-You can then spend those points to acquire the abilities of designated roles. <br>
-However, these abilities are only active for one turn.<br>
+Performing specific actions lets you earn points.<br>
+You can then spend those points to obtain the ability of a designated role.<br>
+However, that ability is only effective for one turn.<br>
 To unlock an ability:<br>
 1. Pet your pet to select an ability<br>
 2. Press the Phantom button to confirm the ability
 
-
-
-## Abilities
-△◇▶ Survive (Expel all roles except Vent, Kill, Sabotage, Impostor)<br>
-　　　 Earn points based on settings. <br>
+## Ability
+△◇▶ Survive (Vent, Kill, Sabotage, Exiling Non-Impostors)<br>
+　　　 Earn points according to the settings.<br>
 ♪ Ability Selection<br>
-　Select the role to unlock the ability for.<br>
+　Select the role whose ability you want to unlock.<br>
 ◎ Ability Unlock<br>
-　Only possible if points exceed the set threshold.<br>
-　Consume points to unlock the ability for the selected role.<br>
+　 Only while your points exceed the set threshold.<br>
+　 Spend points to unlock the selected role's ability.<br>
 
 ### Settings
-| Setting Name | Description |
-|--------|------|
-| Ability Decision Cooldown |  |
-| Points Earned from Sabotage | Points earned when performing sabotage |
-| Points Earned from Vent Opening/Closing | Points earned when entering a vent |
-| Points Earned from Kills | Points earned upon successful kills |
-| Points Earned for Impostor Banishment | Points earned when a non-Impostor is banished |
-| ┗Mark Mad Mates as Impostors | If on, no points are earned even if a Mad Mate is banished |
-| [Mole](https://github.com/KYMario/TownOfHost-K/wiki/モグラ) Ability Unlocked |  |
-|　┗Required Points  | 　　　　　　　　　　　　　- |
-| ┗Kill Cooldown ||
-| Gain the ability of [Mare](https://github.com/KYMario/TownOfHost-K/wiki/メアー) ||
-| ┣Required Points ||
-| ┣Kill Cooldown ||
-| ┣Mear's Kill Cooldown during Blackout ||
-| ┣Mear's Acceleration Value during Blackout ||
-| ┣Name turns red during Blackout ||
-| ┗Kill Distance during Blackout ||
-| [Eraser](https://github.com/KYMario/TownOfHost-K/wiki/イレイサー) ability can be obtained ||
-| ┣Required Points ||
-| ┣Kill Cool ||
-| ┣Cooldown ||
-| ┣Number of Uses ||
-| ┣Remove roles after meeting ||
-| ┣Can remove roles from crewmates ||
-| ┃　┗Can remove roles from Sheriff-type ||
-| ┣Can remove roles from Madmates ||
-| ┗Can remove roles from Neutrals ||
-| Can obtain the [Charisma Master](https://github.com/KYMario/TownOfHost-K/wiki/カリスマスター) Ability Acquisition ||
-| ┣Required Points ||
-| ┣Kill Cooldown ||
-| ┣Grouping Ability Kill Cooldown (≥ Kill Cooldown) | Must be longer than Kill Cooldown |
-| ┣Number of uses for Gathering Ability ||
-| ┣Players who cannot gather self-destruct ||
-| ┗Can gather everyone at once ||
-| [Great Wolf](https://github.com/KYMario/TownOfHost-K/wiki/大狼) ability can be obtained ||
-| ┣Kill Cooldown ||
-| ┣ Counterattack the cause of death from Sheriff's friendly fire ||
-| ┗ Display a special message when surviving ||
-| Can obtain the ability of [Bombardier](https://github.com/KYMario/TownOfHost-K/wiki/爆弾魔) ||
-| ┣ Required Points ||
-| ┣ Kill Cool ||
-| ┣Time until explosion ||
-| ┣Explosion radius ||
-| ┣Number of bombs held ||
-| ┗Cool-down ||
-| Can obtain the [Serial Killer](https://github.com/KYMario/TownOfHost-K/wiki/シリアルキラー) ability ||
-| ┣Required points ||
-| ┣Kill Cool ||
-| ┣Seconds until suicide ||
-| ┗Activates suicide timer from initial state ||
-| Can obtain the [Stealth](https://github.com/KYMario/TownOfHost-K/wiki/ステルス) ability ||
-| ┣Required Points ||
-| ┣Kill Cooldown ||
-| ┣Excludes Impostors from blackout effect ||
-| ┣Fade Duration ||
-| ┗Add a fade room with one click ||
-|　┣Number of rooms that can be faded simultaneously ||
-|　┗Cooldown ||
-| Obtain the [Evil Teller](https://github.com/KYMario/TownOfHost-K/wiki/イビルテラー) ability ||
-| ┣Required Points ||
-| ┣Kill Cooldown ||
-| ┣Cooldown ||
-| ┣Number of Divinations Possible ||
-| ┣Time Required for Divination ||
-| ┣Range Required for Divination ||
-| ┣Divines role instead of faction ||
-| ┣Detects role changes on target ||
-| ┗Resets Kill Cooldown after ability use ||
-| Required Points ||
-| Obtain the [Bounty Hunter](https://github.com/KYMario/TownOfHost-K/wiki/バウンティハンター) ability ||
-| ┣Kill Cooldown ||
-| ┣Target Change Time ||
-| ┣Kill Cooldown when killing target ||
-| ┣Kill Cooldown when killing non-target ||
-| ┗Display arrow pointing to target ||
+| Setting Name | (Setting/Default) | Description |
+|--------|------|-|
+| Activate Ability Cooldown (s) | 0/180/1 (30) |
+| Points Earned from Sabotage (p) | 0/20/0.1 (4) |  |
+| Points Earned from Vent Opening/Closing (p) | 0/20/0.1 (0.5) |  |
+| Points Earned from Kills (p) | 0/20/0.1 (10) |  |
+| Points Earned from Exiling Non-Impostors (p) | 0/20/0.1 (2) |  |
+| ┗Consider Madmate as Impostor | On/Off (Off) |  |
+| Can Obtain the [Mole](https://github.com/KYMario/TownOfHost-K/wiki/モグラ) Ability | On/Off (On) |
+| ┣Required Points (p)  | 0/100/0.1 (20) | |
+| ┗Kill Cooldown (s) | 0/180/1 (30) | |
+| Can Obtain the [Mare](https://github.com/KYMario/TownOfHost-K/wiki/メアー) Ability | On/Off (On) |
+| ┣Required Points (p) | 0/100/0.1 (20) | |
+| ┣Kill Cooldown (s) | 0/180/1 (30) |
+| ┣Mare Kill Cooldown During Lights Out (s) | 0/180/0.5 (15) |
+| ┣Mare Extra Speed During Lights Out (x) | 0/5/0.2 (0) |
+| ┣Name Turns Red During Lights Out | On/Off (On) |
+| ┗Kill Distance During Lights Out | Short/Medium/Long (Short) |
+| Can Obtain the [Eraser](https://github.com/KYMario/TownOfHost-K/wiki/イレイサー) Ability | On/Off (On) |
+| ┣Required Points (p) | 0/100/0.1 (20) |
+| ┣Kill Cooldown (s) | 0/180/1 (30) |
+| ┣Cooldown (s) | 0/180/0.5 (20) |
+| ┣Ability Use Limit (times) | 0/20/1 (2) |
+| ┣Remove Roles After the Meeting | On/Off (Off) |
+| ┣Can Remove Roles from Crewmates | On/Off (Off) |
+| ┃ ┗Can Remove Roles from Sheriff-Type Roles | On/Off (Off) |
+| ┣Can Remove Roles from Madmates | On/Off (On) |
+| ┗Can Remove Roles from Neutrals | On/Off (On) |
+| Can Obtain the [Charisma Star](https://github.com/KYMario/TownOfHost-K/wiki/カリスマスター) Ability | On/Off (On) |
+| ┣Required Points (p) | 0/100/0.1 (20) |
+| ┣Kill Cooldown (s) | 0/180/1 (30) |
+| ┣Gather Ability Cooldown (≥ Kill Cooldown) (s) | 5/180/2.5 (30) | In other words, make it longer than the Kill Cooldown |
+| ┣Gather Ability Uses (times) | 1/10/1 (3) |
+| ┣Players Who Cannot Gather Self-Destruct | On/Off (On) |
+| ┗Can Gather Everyone at Once | On/Off (On) |
+| Can Obtain the [BossWolf](https://github.com/KYMario/TownOfHost-K/wiki/大狼) Ability | On/Off (On) |
+| ┣Required Points (p) | 0/100/0.1 (20) | |
+| ┣Kill Cooldown (s) | 0/100/0.1 (20) |
+| ┣Change Sheriff Misfire Death Cause to Counter | On/Off (On) |
+| ┗Show Special Message While Alive | On/Off (On) |
+| Can Obtain the [Bomber](https://github.com/KYMario/TownOfHost-K/wiki/爆弾魔) Ability | On/Off (On) |
+| ┣Required Points (p) | 0/100/0.1 (20) |
+| ┣Kill Cooldown (s) | 0/180/1 (30) |
+| ┣Time Until Explosion (s) | 1/1000/1 (10) |
+| ┣Blast Range (x) | 0.5/30/ (1) |
+| ┣Number of Bombs Held | 1/99/1 (2) |
+| ┗Cooldown (s) | 0/999/0.5 (15) |
+| Can Obtain the [Serial Killer](https://github.com/KYMario/TownOfHost-K/wiki/シリアルキラー) Ability | On/Off (On) |
+| ┣Required Points (p) | 0/100/0.1 (20) |
+| ┣Kill Cooldown (s) | 0/180/1 (30) |
+| ┣Seconds Until Suicide (s) | 5/900/1 (60) |
+| ┗Activate Suicide Timer from the Start | On/Off (Off) |
+| Can Obtain the [Stealth](https://github.com/KYMario/TownOfHost-K/wiki/ステルス) Ability | On/Off (On) |
+| ┣Required Points (p) | 0/100/0.1 (20) |
+| ┣Kill Cooldown (s) | 0/180/1 (30) |
+| ┣Exclude Impostors from the Blackout Effect | On/Off (On) |
+| ┣Blackout Duration (s) | 0.5/30/0.5 (1) |
+| ┗Add Blackout Rooms with One Click | On/Off (On) |
+| ┣Number of Rooms That Can Be Blacked Out at Once | 1/20/1 (1) |
+| ┗Cooldown (s) | 0/180/0.5 (25) |
+| Can Obtain the [EvilTeller](https://github.com/KYMario/TownOfHost-K/wiki/イビルテラー) Ability | On/Off (On) |
+| ┣Required Points (p) | 0/100/0.1 (20) |
+| ┣Kill Cooldown (s) | 0/180/1 (30) |
+| ┣Cooldown (s) | 0/180/0.5 (25) |
+| ┣Number of Divinations (times) | 1/99/1 (3) |
+| ┣Time Required for Divination (s) | 0/180/0.5 (5) |
+| ┣Range Required for Divination | 1/30/0.25 (1.75) |
+| ┣Divine the Role Instead of the Faction | On/Off (Off) |
+| ┣Know Even if the Target's Role Changes | On/Off (Off) |
+| ┗Reset the Kill Cooldown After Using the Ability | On/Off (Off) |
+| Can Obtain the [Bounty Hunter](https://github.com/KYMario/TownOfHost-K/wiki/バウンティハンター) Ability | On/Off (On) |
+| ┣Required Points (p) | 0/100/0.1 (20) |
+| ┣Kill Cooldown (s) | 0/180/1 (30) |
+| ┣Target Change Time (s) | 5/900/1 (60) |
+| ┣Kill Cooldown When Killing the Target (s) | 0/180/0.5 (2.5) |
+| ┣Kill Cooldown When Killing a Non-Target (s) | 0/180/0.5 (2.5) |
+| ┗Show an Arrow Pointing to the Target | On/Off (On) |
+| Can Obtain the [[Scavenger]] Ability | On/Off (On) |
+| ┣Required Points (p) | 0/100/0.1 (20) |
+| ┣Kill Cooldown (s) | 0/180/0.5 (30) | Kill Button kill cooldown |
+| ┣Kill Cooldown (s) | 0/180/0.5 (35) | Scavenge kill cooldown |
+| ┗Max Skill Uses per Game (times) | 1/20/1 (3) |
+| Can Obtain the [[EvilReporter]] Ability | On/Off (On) |
+| ┣Required Points (p) | 0/100/0.1 (20) |
+| ┣Report Cooldown (s) | 5/60/5 (35) |  |
+| ┣Max Report Count (times) | 1/20/1 (1) |  |
+| ┗Mark Color | Impostor Color/Killer's Faction Color/Killer's Role Color/Killer's Player Color<br>(Impostor Color) |  |

@@ -1,0 +1,38 @@
+0.5x<br>
+![image](https://github.com/user-attachments/assets/526b8f84-6ffa-4b5e-aa55-2378f91f93bb)
+
+1x<br>
+>Kill Range Short is around here<br>
+
+![image](https://github.com/user-attachments/assets/7c30ef03-479e-40c2-a933-113e400f3bfd)
+
+1.5x<br>
+![image](https://github.com/user-attachments/assets/05ec92c7-ba37-4504-bcd3-bd6320a5af0f)
+
+1.75x<br>
+>Kill Range Middle is around here<br>
+
+![image](https://github.com/user-attachments/assets/b6889b5b-baa1-4097-b169-d38e60e28c22)
+
+2x<br>
+![image](https://github.com/user-attachments/assets/987b68f2-5d03-4090-b21b-e599f90931ad)
+
+2.5x<br>
+>Kill Range Long is around here<br>
+
+![image](https://github.com/user-attachments/assets/0bd82ddb-2cd2-4adc-b1e1-2f7eaa9fb18e)
+
+3x<br>
+![image](https://github.com/user-attachments/assets/33ec672b-a31b-43da-979a-332808c606b2)
+
+4x<br>
+![image](https://github.com/user-attachments/assets/814798cf-a159-455f-9dc8-1a4983db47bc)
+
+5x<br>
+![image](https://github.com/user-attachments/assets/e0249e9e-d288-441c-80b6-26500b52078d)
+
+10x<br>
+![image](https://github.com/user-attachments/assets/54ddac48-2769-45a4-a4a2-f9722fc2a692)
+
+20x<br>
+![image](https://github.com/user-attachments/assets/fad1defd-7509-4bdb-8e12-140df30f3369)

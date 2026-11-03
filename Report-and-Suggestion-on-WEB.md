@@ -1,13 +1,13 @@
 # Submitting Inquiries via the Website
 
-This feature allows you to send game logs and other data from *Among Us* to the website to **report bugs** or **ask questions or make suggestions to the administrators**. You do not need to open Discord to submit a ticket.
+This feature allows you to send game logs and other data from Among Us to the website in order to **report bugs** or **ask the administrators questions or make suggestions**. There is no need to open Discord and issue a ticket.
 
-When you select a report type from the in-game menu, the support page will open in your browser. You do not need to type your message within the game; simply enter your message into the form on the support page and submit it. If you select “Report a Bug,” the game logs needed to identify the cause will be automatically attached.
+When you select a report type from the in-game menu, the support page opens in your browser. You do not need to type your message within the game; enter the content into the form on the support page and submit it there. If you select "Bug Report," the game logs used to identify the cause will be attached automatically.
 
 - This form is for submitting reports only. **We do not provide individual replies.** If you require a reply, please submit a ticket via the Discord server.
-- To prevent a large number of reports from being sent in a short period of time, **you can submit up to two reports per 30 minutes**.
+- To prevent a large number of reports from being sent in a short period of time, **you can submit up to 2 reports per 30 minutes**.
 - We do not guarantee an individual response to every report, question, or suggestion.
-- We may not respond to reports deemed to contain inappropriate content, spam, or malicious intent.
+- We may not respond to submissions deemed to contain inappropriate content, spam, or malicious intent.
 - Suggestions are not guaranteed to be implemented or incorporated into the game.
 
 ---
@@ -36,16 +36,16 @@ You can also select and submit multiple log files via the form on the support pa
 
 The logs may contain information such as the following:
 
-- Player names, as well as the names and Friend Codes of participants who were in the same lobby
+- Player names, as well as the names and friend codes of participants who were in the same lobby
 - Match records, such as the room code, game settings, and role assignments
-- Information about installed mods and details of any errors that occurred
-- File paths (depending on your environment, these may include your computer’s username)
+- Information about installed Mods and details of any errors that occurred
+- File paths (depending on your environment, these may include your computer's username)
 
-If you do not wish to submit logs, please submit your report via the support page’s report form rather than through the game itself. Attaching logs is optional when using the form.
+If you do not wish to submit logs, please submit your report via the report form on the support page rather than through the game itself. Attaching logs is optional when using the form.
 
 ### System Information
 
-To help us isolate the environment where the issue occurred, please include the following information with your report. This information does not identify you personally.
+To help narrow down the environment where the issue occurred, the following information is sent along with the report. This information does not identify you personally.
 
 - TownOfHost-Fun version
 - Among Us game version
@@ -53,12 +53,12 @@ To help us isolate the environment where the issue occurred, please include the 
 
 ### ID for Distinguishing Senders
 
-To enforce a limit of two reports per 30 minutes, we generate a unique ID to distinguish senders and store it in both your browser and the game.
+To enforce a limit of 2 reports per 30 minutes, a single ID to distinguish senders is generated and stored in both your browser and the game.
 
 - It is a random string of characters and is not linked to your name, email address, Discord account, or any other personal information.
-- Only this ID, the time of the last submission, and the number of submissions within that 30-minute window are stored in the database.
+- Only this ID, the time of the last submission, and the number of submissions within that window are stored in the database.
 - It is not used for any purpose other than enforcing the submission limit.
-- If you report an issue from within the game, your Friend Code—rather than this ID—is used as the basis for the limit.
+- If you report an issue from within the game, your friend code—rather than this ID—is used as the basis for the limit.
 
 ### Information We Do Not Collect
 
@@ -72,13 +72,13 @@ The reporting feature does not collect or store IP addresses, Discord accounts, 
 
 As a general rule, collected data is not automatically deleted.
 
-From a personal information protection standpoint, **if you wish to have your data deleted**, please contact the administrator via Discord. If you reported the issue from within the game, please provide the **Friend Code** used at the time of submission, and we will delete the corresponding data from the database.
+From a personal information protection standpoint, **if you wish to have your data deleted**, please contact the administrator via Discord. If you reported the issue from within the game, please provide the **friend code** used at the time of submission, and we will delete the corresponding data from the database.
 
 ### Storage Location
 
 Collected data is managed using an external database service (Google Cloud Firestore). Access restrictions are in place, and no one other than administrators can view the contents of the database.
 
-Stored data is used solely for responding to reports and for the purpose of preventing cheating and spam. It will not be disclosed or shared with third parties.
+Stored data is used solely for responding to reports and for the purpose of preventing abuse and spam. It will not be disclosed or shared with third parties.
 
 ### Other Reporting Methods
 
@@ -92,7 +92,7 @@ In addition to the in-game reporting feature, we continue to accept bug reports 
 
 By using this feature to submit reports, questions, or suggestions, you **are deemed to have agreed to the data handling policy and operational rules** outlined on this page.
 
-Depending on the content, we may not respond individually to every report, question, or suggestion. Additionally, submissions deemed inappropriate, spam, or malicious may be ignored or restricted at the administrator’s discretion.
+Depending on the content, we may not respond individually to every report, question, or suggestion. Additionally, submissions deemed inappropriate, spam, or malicious may be ignored or restricted at the administrator's discretion.
 
 We do not guarantee that suggestions will necessarily be implemented or incorporated.
 

@@ -1,35 +1,31 @@
 # Peeler
 Faction: Impostor<br>
-Replacement: Impostor<br>
-Intro: Gradually changing<br>
-![image](https://github.com/user-attachments/assets/09629a13-3f8d-4510-93cd-a8c05952d830)
+Replacement: `Normal Crew Ⓓ`: Crewmate<br>`Vent Ⓥ comes before Kill Ⓚ and Sabotage Ⓢ`: Engineer<br>`Kill Ⓚ and Sabotage Ⓢ are unlocked`: Impostor<br>
+![image](https://github.com/user-attachments/assets/b5d7ca90-035e-4519-a97d-73e3a5c40684)
 
 ## Overview
-Each turn, you switch between Crew and Imposter.<br>
-Additionally, marks are applied based on unlocked abilities.<br>
-
+Each turn, you shift from Crewmate → Impostor.<br>
+Also, marks are applied according to unlocked abilities.<br>
 ### Marks
 Normal Crew: Ⓓ<br>
-Imposter Vision: ⒱<br>
+Impostor Vision: ⒱<br>
 Vent: Ⓥ<br>
-Imposter Detection: Ⓒ<br>
+Impostor Count: Ⓒ<br>
 Kill: Ⓚ<br>
-Knowing Allies: Ⓕ<br>
+See Allies: Ⓕ<br>
 Sabotage: Ⓢ<br>
 
 ## Abilities
-▶ Peeling (After Each Meeting)<br>
-　 An ability set according to the turn is unlocked.
-
-
+▶ Peeling (After Every Meeting)<br>
+  The ability configured for each turn is unlocked.
 
 ### Settings
-| Setting Name | Overview |
-|--------|------|
-| Ability Unlocked on Turn 1 | Ability Held on First Turn |
-| Ability Unlocked on Turn 2 | Ability Obtained on Turn 2 |
-| Ability Unlocked on Turn 3 | Ability Obtained on Turn 3 |
-| Ability Unlocked on Turn 4 | Ability Obtained on Turn 4 |
-| Ability Unlocked on Turn 5 | Ability Obtained on Turn 5 |
-| Abilities unlocked on turn 6 | Abilities obtained on turn 6 |
-| Abilities unlocked on turn 7 | Abilities obtained on turn 7 |
+| Setting Name |(Min/Max/Step (Default)) | Description |
+|--------|--|----|
+| Ability unlocked on Turn 1 | Normal Crew/Impostor Vision/Vent/Impostor Count/Kill/See Allies/Sabotage (Impostor Vision) | Ability held on the first turn |
+| Ability unlocked on Turn 2 | Normal Crew/Impostor Vision/Vent/Impostor Count/Kill/See Allies/Sabotage (Kill) | Ability obtained on Turn 2 |
+| Ability unlocked on Turn 3 | Normal Crew/Impostor Vision/Vent/Impostor Count/Kill/See Allies/Sabotage (Impostor Vision) | Ability obtained on Turn 3 |
+| Ability unlocked on Turn 4 | Normal Crew/Impostor Vision/Vent/Impostor Count/Kill/See Allies/Sabotage (See Allies) | Ability obtained on Turn 4 |
+| Ability unlocked on Turn 5 | Normal Crew/Impostor Vision/Vent/Impostor Count/Kill/See Allies/Sabotage (Sabotage) | Ability obtained on Turn 5 |
+| Ability unlocked on Turn 6 | Normal Crew/Impostor Vision/Vent/Impostor Count/Kill/See Allies/Sabotage (See Allies) | Ability obtained on Turn 6 |
+| Ability unlocked on Turn 7 | Normal Crew/Impostor Vision/Vent/Impostor Count/Kill/See Allies/Sabotage (See Allies) | Ability obtained on Turn 7 |

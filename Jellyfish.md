@@ -1,39 +1,32 @@
 # Jellyfish
 Faction: Neutral<br>
 Replacement: Phantom<br>
-Intro: Grab their head, stick to it, and dissolve their skull
-
-![208794~1](https://github.com/user-attachments/assets/883b4462-69e8-44e1-8859-3a7349054c86)
+Count: Jellyfish
+![image](https://github.com/user-attachments/assets/31952418-e759-46d0-add8-13d4bde84b97)
 
 ## Overview
-
-Pressing the kill button allows predation.<br>
-During predation, both the jellyfish and its prey become immobilized. After a set duration, the prey dies without leaving a corpse.<br>
-Additionally, if a meeting is entered during predation, the predation is interrupted.
-
-
+Pressing the kill button lets you prey on the target.<br>
+During predation, both the Jellyfish and its prey are immobilized, and after the set number of seconds the prey dies without leaving a corpse.<br>
+If a meeting starts during predation, the predation is interrupted.
 
 ## Ability
 △ Predation<br>
-　 Pressing the kill button allows you to latch onto the kill target. After a set duration, you can kill them without leaving a corpse.<br>
-
-
+　 Pressing the kill button latches onto the kill target, and after the set number of seconds you can kill them without leaving a corpse.<br>
 
 ## Settings
-
-| Setting Name          　　      | Description                           |
-|---------------------------|-------------------------------------------|
-| Victory Priority                            |  |
-| Predation Cooldown                          |  |
-| Predation Time                             |  |
-| Predations Required for Victory             | Minimum predations needed for victory. Achieving this grants immediate solo victory. |
-| Can Use Vent                               |  |
-| Can Use Sabotage                   |  |
-| Trigger Self-Report When Bait is Preyed? | Also applies to [Incender](https://github.com/KYMario/TownOfHost-K/wiki/インセンダー) etc. |
-
-
+| Setting Name                                     | (Setting/Default) | Description                                                 |
+|-------------------------------------------|-|------------------------------------------------------|
+| Victory Priority                                | 0/50/1 (2) |
+| Predation Cooldown (s)                           | 5/180/1 (35) |
+| Predation Duration (s)                          | 1/60/1 (10) |
+| Required Devour Count for Win (times)                        | 1/15/1 (4) | Reaching it grants an immediate solo victory. |
+| Can Use Vents                            | On/Off (On) | |
+| Can Use Sabotage                   | On/Off (Off) |
+| Trigger a Self-Report When Eating Bait | On/Off (On) | Also applies to InSender and similar roles |
+| Grant Add-ons | On/Off (On) | Lighting and Moon are enabled<br>For details, see the [Grant Add-ons](https://github.com/KYmario/TownOfHost-K/wiki/属性を付与する) settings |
 
 ## Victory Conditions
-Jellyfish win if any of the following are met:<br>
-1. Number of other Killers is 0 and the number of Jellyfish is equal to or greater than the number of harmless players<br>
-2. Number of preyed is equal to or greater than the set number<br>
+The Jellyfish wins if any of the following is met.<br>
+
+1. The number of other killers is 0, and the number of Jellyfish is greater than or equal to the number of harmless players<br>
+2. The predation count is at least the set number<br>

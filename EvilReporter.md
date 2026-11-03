@@ -1,26 +1,21 @@
-# Evil Reporter
-Faction: Imposter<br>
+# EvilReporter
+Faction: Impostor<br>
 Replacement: Shapeshifter<br>
-Intro: Report corpses remotely<br>
-![200AF0~1](https://github.com/user-attachments/assets/6a007841-9bae-43d7-9879-c4fd4cd1655c)
+![208F98~1](https://github.com/user-attachments/assets/87ab7cfc-4d1e-4e85-bdcf-5ee1ef238335)
 
 ## Overview
-Allows you to select and report corpses.<br>
-Opening the Shiftscreen displays a ● mark on players who died this turn.<br>
-Selecting a marked player lets you report their corpse.<br>
-
-
+You can select a corpse and report it.<br>
+Opening the Shapeshift screen puts a ● mark on players who died this turn.<br>
+Selecting a marked player lets you report that player's corpse.<br>
 
 ## Abilities
 〇 Remote Report<br>
-　 Select a player with a ● mark to<br>
-　 report their corpse<br>
-
-
+  Selecting a player with a ● mark<br>
+  lets you report that player's corpse.<br>
 
 ### Settings
-| Setting Name | Description |
-|--------|------|
-| Report Cooldown | Cooldown for the “Remote Report” ability |
-| Maximum Reports | Maximum number of uses for the “Remote Report” ability |
-| Mark Color | Color of the player mark in the Shapeshift screen |
+| Setting Name | (Min/Max/Step (Default)) | Description |
+|--------|-|-----|
+| Report cooldown | 5/60/5 (35) | Cooldown for the ability "Remote Report" |
+| Maximum report times | 1/20/1 (1) | Maximum number of times the ability "Remote Report" can be used |
+| Mark Color | Impostor Color/Killer Team Color/Killer Role Color/Killer Player Color<br>(Impostor Color) | Color of the players' marks<br>in the Shapeshift screen |

@@ -1,34 +1,23 @@
 # BigBang
-Faction: Impostor  
-Replacement: Phantom  
-Intro: Wipe out the players  
-![204382~1](https://github.com/user-attachments/assets/49fbbc5c-8c82-41d3-918a-5e407949f0f5)
-
+Faction: Impostor<br>
+Replacement: Phantom<br>
+![200F7F~1](https://github.com/user-attachments/assets/9bde9f2e-5e14-4199-a075-3588cce3f223)
 ## Overview
-When **“Show Warning Before Big Bang”** is ON:  
-　　Using the One-Click Button immobilizes the user and displays a warning to players in the same room.  
-　　After the configured number of seconds, the user self-destructs.  
-　　Then, all players currently in the same room are killed.  
-
-When **“Show Warning Before Big Bang”** is OFF:  
-　　Using the One-Click Button causes immediate suicide.  
-　　Then, all players currently in the same room are killed.
+With the One-Click Button, after you become unable to move, a warning is displayed to nearby players (in the same room), depending on the settings.<br>
+Then, after the warning or upon activating the ability, you kill yourself along with all players currently in the same room.<br>
 
 ## Abilities
-◎ Big Bang  
-　 When “Show Warning Before Big Bang” is ON:  
-　 　　User becomes unable to move, and players in the same room receive a warning.  
-　 　　After the configured duration, the user self-destructs, killing all players in the same room.  
-　 When “Show Warning Before Big Bang” is OFF:  
-　 　　User self-destructs instantly, killing all players in the same room.
+◎ Big Bang<br>
+You become unable to move, and depending on the settings a warning is issued to players in the same room.<br>
+Then, after the configured number of seconds, you self-destruct, taking all players in the same room with you.<br>
 
 ### Settings
-| Setting Name | Description |
-|--------------|-------------|
-| Big Bang Cooldown | Cooldown for the Big Bang ability |
-| Involving the Imposter in the Explosion | Whether Impostors are affected by Big Bang |
-| ┗ Count BossWolf as Crew | Whether Big Wolf is counted as Crew for explosion |
-| Involving the Madmate in the Explosion | Whether Madmates are affected by Big Bang |
-| Include King/Guarding players in the explosion | Whether certain protected or special-status players are always affected |
-| Show Warning Before Big Bang | When enabled, players in the same room see a warning beforehand |
-| ┗ Warning duration | Length of time the warning is displayed |
+| Setting Name | (Min/Max/Step (Default)) | Description |
+|-------|-|-----|
+| Big Bang Cooldown | 5/60/5 (35) | Cooldown for the ability "Big Bang" |
+| Involving the Imposter in the Explosion | On/Off (On) | Whether Impostors are caught in the Big Bang |
+| ┗ Count BossWolf as Crew | On/Off (On) | Whether the BossWolf is counted as a Crewmate |
+| Involving the Madmate in the Explosion | On/Off (On) | Whether Madmates are caught in the Big Bang |
+| Include King/Guarding players in the explosion | On/Off (Off) | Whether they are caught in the Big Bang unconditionally |
+| Show warning before Big Bang | On/Off (On) | When enabled, a warning is shown to players<br>in the same room before the Big Bang |
+| ┗ Warning duration | 0/30/0.1 (2) | How long the warning is displayed |

@@ -1,20 +1,17 @@
-# Pet Master
+# PetMaster
 Faction: Impostor<br>
 Replacement: Phantom<br>
-Intro: Let me pet my pet<br>
-![204FD9~1](https://github.com/user-attachments/assets/ca76efbd-d332-48fa-89b5-714cd957f88b)
+![20A22B~1](https://github.com/user-attachments/assets/4864751c-69ce-429d-b0bc-b4101a066b91)
 
 ## Overview
-With a single click, you can make all players pet your pet.<br>
+The One-Click Button makes all players pet their pets.<br>
 
-## Ability
-◎ Make Them Pet<br>
-　 Makes all players pet the pet.<br>
-
-
+## Abilities
+◎ Petting<br>
+  Makes all players pet their pets.<br>
 
 ### Settings
-| Setting Name | Description |
-|--------|------|
-| “Make Pet Petted” Cooldown | Cooldown for the “Make Pet Petted” ability |
-| Maximum Skill Uses per Game | Maximum number of times the “Make Pet Petted” ability can be used |
+| Setting Name | (Min/Max/Step (Default)) | Description |
+|--------|-----|-|
+| Petting Cooldown | 0/180/0.5 (8) | Cooldown for the ability "Petting" |
+| 1Game Maximum skill usage | 1/150/1 (80) | Maximum number of times the ability "Petting" can be used |

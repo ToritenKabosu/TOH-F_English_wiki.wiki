@@ -1,28 +1,23 @@
-# Ruthless Wolf
+# RuthlessWolf
 Faction: Impostor<br>
 Replacement: Impostor<br>
-Intro: I won't rely on anyone anymore
-![image](https://github.com/user-attachments/assets/b5196a29-7e5e-43d4-ab74-1faa4ea99a20)
+![image](https://github.com/user-attachments/assets/11d34517-cecd-4946-8193-94bd4d5f7360)
 
 ## Overview
-You cannot identify fellow Impostors, and attempts to kill them result in their actual death.<br>
-Additionally, sabotage actions affect both fellow Impostors and Madmates.<br>
-
+You cannot identify fellow Impostors, and if you attempt a kill, it simply kills them.<br>
+Also, triggering a sabotage affects fellow Impostors/Madmates as well.<br>
 ### Sabotage
-Reactor: When the timer expires, you win alone<br>
-Communication: Vents become unusable<br>
-Blackout: Impostors/Mad Mates' vision also darkens<br>
+Reactor: When the time limit runs out, you win alone<br>
+Comms: Vents become unusable<br>
+Lights: Impostor/Madmate vision also darkens<br>
 Mushroom Chaos: Allies become indistinguishable
 
 ## Abilities
-
 ★ Renegade (Always Active)<br>
-　 You cannot identify your fellow Impostors.<br>
-　 You can also kill Impostors.<br>
-▶ Betrayal (When Sabotage is activated)<br>
-   Sabotage affects allied Impostors/Madmates as well.<br>
-
-
+  You cannot identify fellow Impostors.<br>
+  Also, you can kill Impostors.<br>
+▶ Betrayal (When a Sabotage Is Triggered)<br>
+  Triggering a sabotage also affects fellow Impostors/Madmates.<br>
 
 ### Settings
 None
